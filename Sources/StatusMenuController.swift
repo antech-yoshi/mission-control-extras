@@ -82,6 +82,10 @@ final class StatusMenuController: NSObject, NSMenuDelegate {
 
         menu.addItem(item(L("Setup Guide…"), #selector(showSetup)))
         menu.addItem(.separator())
+        // Settings sync and updates (Sources/AppCommon; these menus are in Japanese only)
+        if let sync = AppCommonMenu.syncItem() { menu.addItem(sync) }
+        menu.addItem(AppCommonMenu.updateItem())
+        menu.addItem(.separator())
         let quit = item(L("Quit"), #selector(quit))
         quit.keyEquivalent = "q"
         menu.addItem(quit)
@@ -96,6 +100,7 @@ final class StatusMenuController: NSObject, NSMenuDelegate {
     @objc private func toggleShortcut(_ sender: NSMenuItem) {
         guard let raw = sender.representedObject as? String, let shortcut = Shortcut(rawValue: raw) else { return }
         prefs.setEnabled(shortcut, !prefs.isEnabled(shortcut))
+        onPreferencesChanged?()
     }
 
     @objc private func toggleAppIcons() {
