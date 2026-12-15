@@ -1,0 +1,41 @@
+/* Menu */
+"Mission Control Extras v%@" = "Mission Control Extras v%@";
+"⚠️ Enable Accessibility" = "⚠️ アクセシビリティを有効にする";
+"Preferences" = "環境設定";
+"⌘W Closes Window" = "⌘W でウインドウを閉じる";
+"⌥⌘W Closes All Windows" = "⌥⌘W ですべてのウインドウを閉じる";
+"⌘M Minimizes Window" = "⌘M でウインドウをしまう";
+"⌘H Hides App" = "⌘H でアプリを非表示";
+"⌥⌘H Hides Other Apps" = "⌥⌘H でほかのアプリを非表示";
+"⌘Q Quits App" = "⌘Q でアプリを終了";
+"Show App Icons Under Windows" = "ウインドウの下にアプリのアイコンを表示";
+"When Mission Control doesn't group windows by application" = "Mission Controlでウインドウをアプリケーションごとにグループ化していないとき";
+"Open at Login" = "ログイン時に開く";
+"Hide this menu item" = "このメニュー項目を非表示";
+"Setup Guide…" = "セットアップガイド…";
+"Quit" = "終了";
+"Hide the menu bar item?" = "メニューバー項目を非表示にしますか？";
+"To show it again, open Mission Control Extras again from the Applications folder." = "再表示するには、アプリケーションフォルダから Mission Control Extras をもう一度開いてください。";
+"Hide" = "非表示";
+"Cancel" = "キャンセル";
+"Close Window" = "ウインドウを閉じる";
+
+/* Onboarding */
+"Welcome to Mission Control Extras" = "Mission Control Extras へようこそ";
+"Two quick steps and you're ready to go." = "2つの簡単なステップで準備完了です。";
+"Accessibility" = "アクセシビリティ";
+"Needed to find and close windows in Mission Control." = "Mission Control でウインドウを見つけて閉じるために必要です。";
+"Allow…" = "許可…";
+"Allowed" = "許可済み";
+"Start at Login" = "ログイン時に開く";
+"Mission Control Extras works best when it starts at login, so it can automatically detect when Mission Control is shown." = "ログイン時に起動しておくと、Mission Control が表示されたときに自動的に検出できます。";
+"Ready whenever you open Mission Control" = "Mission Control を開けばいつでも使えます";
+"Allow Accessibility access to get started." = "アクセシビリティを許可すると使えるようになります。";
+"Done" = "完了";
+"Drag %1$@ to the list above to allow %2$@" = "%1$@ が一覧にない場合は、このアイコンを上のリストにドラッグして%2$@を許可してください";
+"Close" = "閉じる";
+
+/* Other instances */
+"There are %d other instances of Mission Control Extras currently running." = "現在、ほかに%d個の Mission Control Extras のインスタンスが実行中です。";
+"Mission Control Extras only operates correctly if there is exactly one running instance." = "Mission Control Extras は、実行中のインスタンスが1つだけの場合にのみ正しく動作します。";
+"Kill Other Instances" = "ほかのインスタンスを終了";
