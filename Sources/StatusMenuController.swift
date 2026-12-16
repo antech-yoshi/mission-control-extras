@@ -24,7 +24,7 @@ final class StatusMenuController: NSObject, NSMenuDelegate {
         guard statusItem == nil else { return }
         let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
         item.button?.image = Self.statusImage()
-        item.button?.toolTip = "Mission Control Extras"
+        // アイコンにはヒント（toolTip）を付けない。macOS 27.2 では、メニューバーのアイコンのヒントが画面に残り、付け直すとポインターの位置へ移って、画面の途中に出たままになることがあるため
         item.menu = menu
         statusItem = item
     }
